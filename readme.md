@@ -1,4 +1,4 @@
-LUXURY AUTO - PREMIUM CAR SALES PLATFORM 🚗
+LUXURY AUTO - PREMIUM CAR SALES PLATFORM 
 
 A fully responsive car sales e-commerce platform built with HTML, CSS, and JavaScript that allows users to browse, filter, and purchase luxury vehicles across four premium categories including Rolls Royce, Subaru, Range Rover, and Mercedes. The platform features 24 unique vehicles with six models per category, each displaying the car name, price in Kenyan Shillings, and category badge.
 
@@ -6,4 +6,4 @@ The filtering system enables users to search for cars by name with real-time res
 
 The shopping cart functionality allows users to add cars with quantity tracking, remove individual items, view real-time cart total calculations, and access a slide-out cart sidebar with smooth animation. A complete checkout process includes a customer information form collecting name, email, phone number, shipping address, and payment method selection with order summary display and success notifications.
 
-The platform is built using HTML5 for structure, CSS3 for styling with Grid and Flexbox layouts, and JavaScript ES6 for interactivity. All prices are formatted in Kenyan Shillings with proper currency display. The design is fully responsive across desktop displaying three columns, tablet with two columns, and mobile with a single column layout. The cart sidebar adapts seamlessly to all screen sizes. To use the platform, simply download all files, create an images folder for car photos, update image paths if needed, and open index.html in any modern browser. The code is easily customizable by editing the price values in the cars array or adding additional vehicles to expand the catalog.
+The platform is built using HTML for structure, CSS for styling with Grid and Flexbox layouts, and JavaScript for interactivity. All prices are formatted in Kenyan Shillings with proper currency display. The design is fully responsive across desktop displaying three columns, tablet with two columns, and mobile with a single column layout. The cart sidebar adapts seamlessly to all screen sizes. To use the platform, simply download all files, create an images folder for car photos, update image paths if needed, and open index.html in any modern browser. The code is easily customizable by editing the price values in the cars array or adding additional vehicles to expand the catalog.
