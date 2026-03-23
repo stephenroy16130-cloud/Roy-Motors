@@ -13,24 +13,24 @@ const cars = [
     { id: 8, name: "Subaru Outback", price: 4900000, category: "subaru", image: "images/outback.jpeg", description: "Adventure wagon" },
     { id: 9, name: "Subaru Forester", price: 4500000, category: "subaru", image: "images/forester.jpeg", description: "Compact SUV" },
     { id: 10, name: "Subaru Crosstrek", price: 4100000, category: "subaru", image: "images/crosstrex.jpeg", description: "Crossover" },
-    { id: 11, name: "Subaru Legacy", price: 4400000, category: "subaru", image: "", description: "Midsize sedan" },
-    { id: 12, name: "Subaru BRZ", price: 4000000, category: "subaru", image: "", description: "Sports coupe" },
+    { id: 11, name: "Subaru Legacy", price: 4400000, category: "subaru", image: "images/legacy.jpeg", description: "Midsize sedan" },
+    { id: 12, name: "Subaru BRZ", price: 4000000, category: "subaru", image: "images/BRZ.jpeg", description: "Sports coupe" },
     
     // Range Rover
-    { id: 13, name: "Range Rover Velar", price: 11000000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Modern luxury SUV" },
-    { id: 14, name: "Range Rover Sport", price: 12300000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Performance SUV" },
-    { id: 15, name: "Range Rover Evoque", price: 8400000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Compact luxury" },
-    { id: 16, name: "Range Rover Autobiography", price: 19500000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Flagship luxury" },
-    { id: 17, name: "Range Rover Westminster", price: 15600000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Executive SUV" },
-    { id: 18, name: "Range Rover Defender", price: 9100000, category: "rangerover", image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=400&h=300&fit=crop", description: "Off-road legend" },
+    { id: 13, name: "Range Rover Velar", price: 11000000, category: "rangerover", image: "images/velar.jpeg", description: "Modern luxury SUV" },
+    { id: 14, name: "Range Rover Sport", price: 12300000, category: "rangerover", image: "images/sport.jpeg", description: "Performance SUV" },
+    { id: 15, name: "Range Rover Evoque", price: 8400000, category: "rangerover", image: "images/evoque.jpeg", description: "Compact luxury" },
+    { id: 16, name: "Range Rover Autobiography", price: 19500000, category: "rangerover", image: "images/autobiography.jpeg", description: "Flagship luxury" },
+    { id: 17, name: "Range Rover Westminster", price: 15600000, category: "rangerover", image: "images/westminster.jpeg", description: "Executive SUV" },
+    { id: 18, name: "Range Rover Defender", price: 9100000, category: "rangerover", image: "images/defender.jpeg", description: "Off-road legend" },
     
     // Mercedes
-    { id: 19, name: "Mercedes S-Class", price: 15600000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "The benchmark luxury sedan" },
-    { id: 20, name: "Mercedes E-Class", price: 9750000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "Executive sedan" },
-    { id: 21, name: "Mercedes G-Wagon", price: 23400000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "Iconic off-roader" },
-    { id: 22, name: "Mercedes C-Class", price: 7150000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "Entry luxury" },
-    { id: 23, name: "Mercedes AMG GT", price: 18200000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "Performance coupe" },
-    { id: 24, name: "Mercedes GLE", price: 11050000, category: "mercedes", image: "https://images.unsplash.com/photo-1622470953794-aa9a70b6c3c6?w=400&h=300&fit=crop", description: "Luxury SUV" }
+    { id: 19, name: "Mercedes S-Class", price: 15600000, category: "mercedes", image: "images/s-class.jpeg", description: "The benchmark luxury sedan" },
+    { id: 20, name: "Mercedes E-Class", price: 9750000, category: "mercedes", image: "images/e-class.jpeg", description: "Executive sedan" },
+    { id: 21, name: "Mercedes G-Wagon", price: 23400000, category: "mercedes", image: "images/g-wagon.jpeg", description: "Iconic off-roader" },
+    { id: 22, name: "Mercedes C-Class", price: 7150000, category: "mercedes", image: "images/c-class.jpeg", description: "Entry luxury" },
+    { id: 23, name: "Mercedes AMG GT", price: 18200000, category: "mercedes", image: "images/amg-gt.jpeg", description: "Performance coupe" },
+    { id: 24, name: "Mercedes GLE", price: 11050000, category: "mercedes", image: "images/gle.jpeg", description: "Luxury SUV" }
 ];
 
 let cart = [];
